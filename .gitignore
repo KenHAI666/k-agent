@@ -4,12 +4,15 @@ k-agent-main.zip
 web/package-lock.json
 web/.env
 
-# Claude 本機設定不進版控，但保留已安裝的 SEO Coach 技能
+# Claude 本機設定不進版控，但保留要公開發佈的技能
 .claude/*
 !.claude/skills/
 .claude/skills/*
 !.claude/skills/seo-coach/
-!.claude/skills/k-threads-write/
+!.claude/skills/k-threads-write-course/
+
+# 自用版（含私有資料）不進版控，只在本機安裝
+# .claude/skills/k-threads-write/  ← 刻意不加例外
 
 # 其他 root 層 skills 安裝不進版控
 /skills/
